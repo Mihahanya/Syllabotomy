@@ -1,0 +1,8 @@
+# Локальный корпус Genius и воспроизводимая выборка для demo_songs.
+/song_lyrics.csv
+/songs_ru.csv
+/demo_songs.ipynb
+__pycache__/
+.ipynb_checkpoints/
+/corpora/
+git ignore/
