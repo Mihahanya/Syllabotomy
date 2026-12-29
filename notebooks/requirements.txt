@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+tqdm
+ipykernel
+huggingface_hub
+cmudict
